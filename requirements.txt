@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+evidently
+fastapi
+uvicorn
+mlflow
+streamlit
+joblib
+pydantic
+python-multipart
+python-dotenv
